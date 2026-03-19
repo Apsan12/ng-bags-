@@ -84,7 +84,7 @@ const Products = () => {
     <div>
       {loader ? (
         <div className="flex justify-center items-center h-screen bg-gray-300">
-          <div class="loader"></div>
+          <div className="loader"></div>
         </div>
       ) : (
         <div className="flex ">
@@ -104,24 +104,24 @@ const Products = () => {
                     {product.map((value, index) => {
                       return (
                         <div
-                          class="w-[190px] md:w-[20%] p-3 flex flex-col rounded-md shadow-xl"
+                          className="w-[190px] md:w-[20%] p-3 flex flex-col rounded-md shadow-xl"
                           key={index}
                         >
-                          <div class="duration-500  hover:contrast-100 object-fill overflow-hidden 2xl:h-[330px] lg:h-[230px] h-[222px] rounded-lg">
+                          <div className="duration-500  hover:contrast-100 object-fill overflow-hidden 2xl:h-[330px] lg:h-[230px] h-[222px] rounded-lg">
                             <img
                               src={value.image}
                               className="rounded-lg  w-full"
                               alt="BagImage"
                             />
                           </div>
-                          <div class="flex flex-col gap-[10px] w-full">
-                            <div class="flex flex-col justify-center items-center w-full">
-                              <div class="w-full flex justify-center">
-                                <span class="text-xl font-montserrat font-extrabold text-center pt-[5px] ">
+                          <div className="flex flex-col gap-[10px] w-full">
+                            <div className="flex flex-col justify-center items-center w-full">
+                              <div className="w-full flex justify-center">
+                                <span className="text-xl font-montserrat font-extrabold text-center pt-[5px] ">
                                   {value.productName}
                                 </span>
                               </div>
-                              <p class="text-xs text-gray-700  h-[38px] text-center tracking-wider pt-[5px] line-clamp-2">
+                              <p className="text-xs text-gray-700  h-[38px] text-center tracking-wider pt-[5px] line-clamp-2">
                                 {value.productDescription}
                               </p>
                               <span className="flex text-black font-ubuntu gap-[20px] py-[px]">

@@ -30,7 +30,7 @@ function App() {
       <div className="flex justify-center items-center h-screen">
         <div className="flex flex-col gap-[10px] items-center justify-center ">
           <p className="font-bold text-[20px] text-primary">NBU BAGS</p>
-          <div class="loader"></div>
+          <div className="loader"></div>
         </div>
       </div>
     );
